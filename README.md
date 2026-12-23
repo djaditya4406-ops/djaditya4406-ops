@@ -46,16 +46,7 @@ I'm looking for an entry-level **developer or QA role** and can **join immediate
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🎵 Spotify Clone
-`Core Java` `JDBC` `MySQL`
-
-- Music library and player application
-- Songs stored and queried in MySQL
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🏋️ Gym Membership Website
 `Python` `Django` `In progress`
