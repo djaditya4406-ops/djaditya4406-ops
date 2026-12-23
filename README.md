@@ -1,4 +1,4 @@
-<p><img src="banner.svg" alt="Aditya H, Software Developer and QA Intern, Bengaluru. 92% theft detection accuracy, 74 regression test cases designed, 13 browser tests automated." width="100%"></p>
+<p><img src="banner.svg" alt="Aditya H, Software Developer and QA Intern, Bengaluru. 3 internships, 74 regression test cases designed, 13 browser tests automated." width="100%"></p>
 
 I build web apps with Python and Django, and I test software at Qxf2 Services.
 I'm looking for an entry-level **developer or QA role** and can **join immediately**.
@@ -29,8 +29,8 @@ I'm looking for an entry-level **developer or QA role** and can **join immediate
 ### ⚡ POWER TRACE
 `Python` `Django` `Scikit-learn`
 
-- Predicts electricity theft from consumption data
-- 92% accuracy on 50,000+ records
+- Compares 4 ML models on 25,574 meter records
+- Complaint system with photo upload and status tracking
 - MCA final-year project
 
 </td>
