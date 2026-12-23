@@ -29,7 +29,7 @@ I'm looking for an entry-level **developer or QA role** and can **join immediate
 ### ⚡ POWER TRACE
 `Python` `Django` `Scikit-learn`
 
-- Compares 4 ML models on 25,574 meter records
+- Compares 4 ML models on 25,490 meter records
 - Complaint system with photo upload and status tracking
 - MCA final-year project
 
